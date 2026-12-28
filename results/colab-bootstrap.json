@@ -1,0 +1,20 @@
+{
+  "what": "how long the per-session Colab setup takes; the term missing from the cost projection",
+  "measured_at_utc": "2026-12-28T09:29:31Z",
+  "total_seconds": 566,
+  "total_minutes": 9.43,
+  "model_tag": "qwen2.5-coder:32b-instruct-q4_K_M",
+  "model_pull_seconds": 0,
+  "model_was_cached": true,
+  "model_cache_mb_after": 18932,
+  "uv_version": "0.13.4",
+  "uv_pinned": "0.13.4",
+  "uv_build_bound_warning": true,
+  "uv_build_bound_warnings": ["warning: `build_system.requires = [\"uv-build>=0.11.28,<0.12\"]` does not contain the current uv version 0.13.4"],
+  "drive_mounted": false,
+  "data_source": "present",
+  "data_seconds": 0,
+  "record_source": "colab-sonuclari@60e5857",
+  "steps": [{"step":"A. GPU","seconds":0},{"step":"B. Drive (optional)","seconds":0},{"step":"C. Repository","seconds":0},{"step":"C2. Git LFS","seconds":0},{"step":"C3. uv","seconds":0},{"step":"D. Portable bootstrap","seconds":552},{"step":"D2. What the run actually requires","seconds":1},{"step":"E. Record database from the results branch","seconds":2},{"step":"E2. Every remaining step's prerequisites, asked at once","seconds":10},{"step":"F. Ollama","seconds":0},{"step":"G. Model","seconds":1}],
+  "note": "This is one session's setup. results/compute-cost.json projects episode time only, so the design's real cost is that projection plus this number once per session."
+}

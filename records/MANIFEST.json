@@ -1,0 +1,42 @@
+{
+  "comment": "The record databases, published as encrypted assets in the repository's releases (K-194). scripts/restore_records.py checks each downloaded asset against `asset_sha256`, opens it with `appworld unpack <name>`, checks the restored file against `bytes` and `sha256`, and writes it to `path`. A bundle's bytes change with every packing (K-205), so `asset_sha256` belongs to the one published file and `sha256` to the database itself. `episodes` is the row count of the database's episodes table. scripts/pack_records.py makes an asset and its entry.",
+  "packer": "appworld.common.crypto.pack_bundle, appworld 0.2.0.dev0 at a072b7a86e7c1d5b1d7175659d750ebb9b79f10a, with the package's own constants; files under <name>/",
+  "databases": [
+    {
+      "asset": "zihin.bundle",
+      "asset_sha256": "f07b0ca883fc96921e62c26693198d22674b86a304b8ad398f54a70fdd19e827",
+      "name": "zihin",
+      "path": "results/zihin.sqlite",
+      "sha256": "8650042f79b4200a273d19299ba79b20ef9a2eaf259a799f1508aa63ea448752",
+      "bytes": 2670592,
+      "episodes": 62
+    },
+    {
+      "asset": "zihin-2.bundle",
+      "asset_sha256": "45459f70b1e47dd72fbd0115badfeb75d8a774f57c4ca327cef87b2cff77304b",
+      "name": "zihin-2",
+      "path": "results/zihin-2.sqlite",
+      "sha256": "52d2ee9be9b65b11f104fc48e2b6c0241ce1da179ad61c877e54d8b9c087aa80",
+      "bytes": 11476992,
+      "episodes": 164
+    },
+    {
+      "asset": "zihin-3.bundle",
+      "asset_sha256": "2b5d746040de2f53b3f82f2b38bc61a84b6df4f1d7e74ca8dbf0eeff60753cf4",
+      "name": "zihin-3",
+      "path": "results/zihin-3.sqlite",
+      "sha256": "1eacc2ed07dc788420762d2bf4fd7f1f6ead22a006cd1ef60324e910a9a8f41a",
+      "bytes": 63754240,
+      "episodes": 1334
+    },
+    {
+      "asset": "zihin-3-colab.bundle",
+      "asset_sha256": "041ef988b2e11cf08331c5ea6e2971801ade39f2715e3b22257b955dc688096e",
+      "name": "zihin-3-colab",
+      "path": "results/zihin-3-colab.sqlite",
+      "sha256": "2e46b7d726881d8a7656f80915c33c3713d2af39c84e07d0a6afc4f3c4aeb8c9",
+      "bytes": 2707456,
+      "episodes": 62
+    }
+  ]
+}

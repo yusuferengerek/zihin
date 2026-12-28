@@ -1,0 +1,1656 @@
+{
+  "what": "phase 1's preregistered analysis (K-241)",
+  "inputs": {
+    "record": "results/zihin-3.sqlite",
+    "record_sha256": "1eacc2ed07dc788420762d2bf4fd7f1f6ead22a006cd1ef60324e910a9a8f41a",
+    "episodes": 930,
+    "analysis_commit": "3bae9aa87df7d2fcfc4eeb6edadf63330f590371",
+    "bootstrap_seed": 20260819,
+    "bootstrap_iterations": 10000
+  },
+  "prerequisite_gate": {
+    "measured_in": "results/stratum-rates.json",
+    "passed": 7,
+    "tasks": 25,
+    "rate": 0.28,
+    "minimum": 0.25,
+    "passes": true,
+    "tasks_shared_with_the_experiment": [],
+    "scenarios": 22,
+    "scenarios_shared_with_the_experiment": 22,
+    "experiment_tasks_of_a_shared_scenario": 34
+  },
+  "verdicts": {
+    "Y-1": {
+      "reading": "contains zero",
+      "verdict": "the hypothesis is not supported: the difference is not distinguishable from zero",
+      "reading_without_the_split_card_tasks": "contains zero",
+      "readings_agree": true,
+      "readings_at_the_other_ceilings": {
+        "1.5": "contains zero",
+        "2.0": "contains zero"
+      }
+    },
+    "Y-6.2": {
+      "reading": "contains zero",
+      "verdict": "the content is not told apart from the volume",
+      "reading_without_the_split_card_tasks": "contains zero",
+      "readings_agree": true,
+      "readings_at_the_other_ceilings": {
+        "1.5": "contains zero",
+        "2.0": "contains zero"
+      }
+    }
+  },
+  "escalation": {
+    "condition": "the bootstrap interval of Y-1 on its declared set does not exclude zero",
+    "fires": true,
+    "action_tasks_if_it_fires": [
+      400,
+      557
+    ]
+  },
+  "coverage_gate": {
+    "covered": 103,
+    "tasks": 104,
+    "rate": 0.990385,
+    "minimum": 0.25,
+    "fires": false
+  },
+  "estimates": [
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "all",
+      "tasks": 103,
+      "treatment_mean": 48.401294,
+      "control_mean": 46.815534,
+      "difference": 1.585761,
+      "low": -1.20712,
+      "high": 4.255663
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "treatment_mean": 47.155172,
+      "control_mean": 46.873563,
+      "difference": 0.281609,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 54.0625,
+      "control_mean": 47.541667,
+      "difference": 6.520833,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 46.814815,
+      "control_mean": 44.839506,
+      "difference": 1.975309,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "split",
+      "tasks": 2,
+      "treatment_mean": 60.666667,
+      "control_mean": 66.0,
+      "difference": -5.333333,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "all",
+      "tasks": 103,
+      "treatment_mean": 70.427184,
+      "control_mean": 67.786408,
+      "difference": 2.640777,
+      "low": -1.877023,
+      "high": 6.919094
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "treatment_mean": 68.683908,
+      "control_mean": 68.011494,
+      "difference": 0.672414,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 79.645833,
+      "control_mean": 69.020833,
+      "difference": 10.625,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 67.358025,
+      "control_mean": 64.259259,
+      "difference": 3.098765,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "split",
+      "tasks": 2,
+      "treatment_mean": 88.666667,
+      "control_mean": 99.0,
+      "difference": -10.333333,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "all",
+      "tasks": 103,
+      "treatment_mean": 92.453074,
+      "control_mean": 88.757282,
+      "difference": 3.695793,
+      "low": -2.543689,
+      "high": 9.634304
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "treatment_mean": 90.212644,
+      "control_mean": 89.149425,
+      "difference": 1.063218,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 105.229167,
+      "control_mean": 90.5,
+      "difference": 14.729167,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 87.901235,
+      "control_mean": 83.679012,
+      "difference": 4.222222,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "split",
+      "tasks": 2,
+      "treatment_mean": 116.666667,
+      "control_mean": 132.0,
+      "difference": -15.333333,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "all",
+      "tasks": 101,
+      "treatment_mean": 48.158416,
+      "control_mean": 46.435644,
+      "difference": 1.722772,
+      "low": -1.118812,
+      "high": 4.448845
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "treatment_mean": 47.155172,
+      "control_mean": 46.873563,
+      "difference": 0.281609,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 54.0625,
+      "control_mean": 47.541667,
+      "difference": 6.520833,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 46.814815,
+      "control_mean": 44.839506,
+      "difference": 1.975309,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "all",
+      "tasks": 101,
+      "treatment_mean": 70.066007,
+      "control_mean": 67.168317,
+      "difference": 2.89769,
+      "low": -1.706271,
+      "high": 7.273927
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "treatment_mean": 68.683908,
+      "control_mean": 68.011494,
+      "difference": 0.672414,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 79.645833,
+      "control_mean": 69.020833,
+      "difference": 10.625,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 67.358025,
+      "control_mean": 64.259259,
+      "difference": 3.098765,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "all",
+      "tasks": 101,
+      "treatment_mean": 91.973597,
+      "control_mean": 87.90099,
+      "difference": 4.072607,
+      "low": -2.277228,
+      "high": 10.105611
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "treatment_mean": 90.212644,
+      "control_mean": 89.149425,
+      "difference": 1.063218,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 105.229167,
+      "control_mean": 90.5,
+      "difference": 14.729167,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-1",
+      "treatment": "skills_failures",
+      "control": "baseline",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 87.901235,
+      "control_mean": 83.679012,
+      "difference": 4.222222,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "all",
+      "tasks": 101,
+      "treatment_mean": 48.749175,
+      "control_mean": 46.468647,
+      "difference": 2.280528,
+      "low": -0.755776,
+      "high": 5.260726
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "treatment_mean": 47.738095,
+      "control_mean": 47.208333,
+      "difference": 0.529762,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 54.0625,
+      "control_mean": 51.041667,
+      "difference": 3.020833,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 46.814815,
+      "control_mean": 40.777778,
+      "difference": 6.037037,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.0,
+      "card": "split",
+      "tasks": 2,
+      "treatment_mean": 60.666667,
+      "control_mean": 66.0,
+      "difference": -5.333333,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "all",
+      "tasks": 101,
+      "treatment_mean": 71.112211,
+      "control_mean": 67.221122,
+      "difference": 3.891089,
+      "low": -1.122112,
+      "high": 8.752475
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "treatment_mean": 69.857143,
+      "control_mean": 68.904762,
+      "difference": 0.952381,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 79.645833,
+      "control_mean": 73.604167,
+      "difference": 6.041667,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 67.358025,
+      "control_mean": 57.592593,
+      "difference": 9.765432,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 1.5,
+      "card": "split",
+      "tasks": 2,
+      "treatment_mean": 88.666667,
+      "control_mean": 99.0,
+      "difference": -10.333333,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "all",
+      "tasks": 101,
+      "treatment_mean": 93.475248,
+      "control_mean": 87.973597,
+      "difference": 5.50165,
+      "low": -1.458746,
+      "high": 12.290429
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "treatment_mean": 91.97619,
+      "control_mean": 90.60119,
+      "difference": 1.375,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 105.229167,
+      "control_mean": 96.166667,
+      "difference": 9.0625,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 87.901235,
+      "control_mean": 74.407407,
+      "difference": 13.493827,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "declared set",
+      "ceiling": 2.0,
+      "card": "split",
+      "tasks": 2,
+      "treatment_mean": 116.666667,
+      "control_mean": 132.0,
+      "difference": -15.333333,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "all",
+      "tasks": 99,
+      "treatment_mean": 48.508418,
+      "control_mean": 46.074074,
+      "difference": 2.434343,
+      "low": -0.626263,
+      "high": 5.407407
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "treatment_mean": 47.738095,
+      "control_mean": 47.208333,
+      "difference": 0.529762,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 54.0625,
+      "control_mean": 51.041667,
+      "difference": 3.020833,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 46.814815,
+      "control_mean": 40.777778,
+      "difference": 6.037037,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "all",
+      "tasks": 99,
+      "treatment_mean": 70.757576,
+      "control_mean": 66.579125,
+      "difference": 4.178451,
+      "low": -0.851852,
+      "high": 9.111111
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "treatment_mean": 69.857143,
+      "control_mean": 68.904762,
+      "difference": 0.952381,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 79.645833,
+      "control_mean": 73.604167,
+      "difference": 6.041667,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 1.5,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 67.358025,
+      "control_mean": 57.592593,
+      "difference": 9.765432,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "all",
+      "tasks": 99,
+      "treatment_mean": 93.006734,
+      "control_mean": 87.084175,
+      "difference": 5.922559,
+      "low": -1.087542,
+      "high": 12.784512
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "treatment_mean": 91.97619,
+      "control_mean": 90.60119,
+      "difference": 1.375,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "treatment_mean": 105.229167,
+      "control_mean": 96.166667,
+      "difference": 9.0625,
+      "low": null,
+      "high": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "treatment": "skills_failures",
+      "control": "irrelevant_retrieval",
+      "task_set": "without the split-card tasks",
+      "ceiling": 2.0,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "treatment_mean": 87.901235,
+      "control_mean": 74.407407,
+      "difference": 13.493827,
+      "low": null,
+      "high": null
+    }
+  ],
+  "wilcoxon_uncensored": [
+    {
+      "contrast": "Y-1",
+      "task_set": "declared set",
+      "card": "all",
+      "tasks": 103,
+      "uncensored_tasks": 5,
+      "difference": 0.866667,
+      "zeros": 0,
+      "positive_ranks": 9.0,
+      "negative_ranks": 6.0,
+      "p": 0.75
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "declared set",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "uncensored_tasks": 2,
+      "difference": 2.0,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "declared set",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "uncensored_tasks": 0,
+      "difference": null,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "declared set",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "uncensored_tasks": 3,
+      "difference": 0.111111,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "declared set",
+      "card": "split",
+      "tasks": 2,
+      "uncensored_tasks": 0,
+      "difference": null,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "without the split-card tasks",
+      "card": "all",
+      "tasks": 101,
+      "uncensored_tasks": 5,
+      "difference": 0.866667,
+      "zeros": 0,
+      "positive_ranks": 9.0,
+      "negative_ranks": 6.0,
+      "p": 0.75
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "without the split-card tasks",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 58,
+      "uncensored_tasks": 2,
+      "difference": 2.0,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "without the split-card tasks",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "uncensored_tasks": 0,
+      "difference": null,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-1",
+      "task_set": "without the split-card tasks",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "uncensored_tasks": 3,
+      "difference": 0.111111,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "declared set",
+      "card": "all",
+      "tasks": 101,
+      "uncensored_tasks": 6,
+      "difference": 0.611111,
+      "zeros": 0,
+      "positive_ranks": 14.0,
+      "negative_ranks": 7.0,
+      "p": 0.59375
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "declared set",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "uncensored_tasks": 2,
+      "difference": 0.0,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "declared set",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "uncensored_tasks": 0,
+      "difference": null,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "declared set",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "uncensored_tasks": 4,
+      "difference": 0.916667,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "declared set",
+      "card": "split",
+      "tasks": 2,
+      "uncensored_tasks": 0,
+      "difference": null,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "without the split-card tasks",
+      "card": "all",
+      "tasks": 99,
+      "uncensored_tasks": 6,
+      "difference": 0.611111,
+      "zeros": 0,
+      "positive_ranks": 14.0,
+      "negative_ranks": 7.0,
+      "p": 0.59375
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "without the split-card tasks",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "uncensored_tasks": 2,
+      "difference": 0.0,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "without the split-card tasks",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "uncensored_tasks": 0,
+      "difference": null,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    },
+    {
+      "contrast": "Y-6.2",
+      "task_set": "without the split-card tasks",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "uncensored_tasks": 4,
+      "difference": 0.916667,
+      "zeros": null,
+      "positive_ranks": null,
+      "negative_ranks": null,
+      "p": null
+    }
+  ],
+  "directional": [
+    {
+      "comparison": "irrelevant_retrieval - baseline, volume-matched tasks",
+      "card": "all",
+      "tasks": 101,
+      "difference": -0.69637,
+      "direction": "fewer calls"
+    },
+    {
+      "comparison": "irrelevant_retrieval - baseline, volume-matched tasks",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "difference": -0.297619,
+      "direction": "fewer calls"
+    },
+    {
+      "comparison": "irrelevant_retrieval - baseline, volume-matched tasks",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 16,
+      "difference": 3.5,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "irrelevant_retrieval - baseline, volume-matched tasks",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "difference": -4.061728,
+      "direction": "fewer calls"
+    },
+    {
+      "comparison": "irrelevant_retrieval - baseline, volume-matched tasks",
+      "card": "split",
+      "tasks": 2,
+      "difference": 0.0,
+      "direction": "no difference"
+    },
+    {
+      "comparison": "skills_failures - baseline, seen tasks",
+      "card": "all",
+      "tasks": 3,
+      "difference": 2.0,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "skills_failures - baseline, seen tasks",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 2,
+      "difference": 1.666667,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "skills_failures - baseline, seen tasks",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 1,
+      "difference": 2.666667,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "skills_failures - baseline, unseen tasks",
+      "card": "all",
+      "tasks": 100,
+      "difference": 1.573333,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "skills_failures - baseline, unseen tasks",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 56,
+      "difference": 0.232143,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "skills_failures - baseline, unseen tasks",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 15,
+      "difference": 6.777778,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "skills_failures - baseline, unseen tasks",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 27,
+      "difference": 1.975309,
+      "direction": "more calls"
+    },
+    {
+      "comparison": "skills_failures - baseline, unseen tasks",
+      "card": "split",
+      "tasks": 2,
+      "difference": -5.333333,
+      "direction": "fewer calls"
+    }
+  ],
+  "accumulation_episodes_compared_with": 207,
+  "seen_tasks": [
+    "7847649_2",
+    "7847649_3",
+    "afc4005_2"
+  ],
+  "rates": [
+    {
+      "scope": "covered",
+      "condition": "baseline",
+      "card": "all",
+      "episodes": 309,
+      "pass_rate": 0.330097,
+      "censoring_rate": 0.669903,
+      "ceiling_hit_rate": 0.019417,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 293,
+        "no_progress": 10,
+        "step_ceiling": 6
+      },
+      "model_calls": 6104,
+      "successful_api_calls": 13181,
+      "calls_per_successful_api_call": 0.463091
+    },
+    {
+      "scope": "covered",
+      "condition": "baseline",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "episodes": 174,
+      "pass_rate": 0.287356,
+      "censoring_rate": 0.712644,
+      "ceiling_hit_rate": 0.017241,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 164,
+        "no_progress": 7,
+        "step_ceiling": 3
+      },
+      "model_calls": 3639,
+      "successful_api_calls": 7675,
+      "calls_per_successful_api_call": 0.474137
+    },
+    {
+      "scope": "covered",
+      "condition": "baseline",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "episodes": 48,
+      "pass_rate": 0.333333,
+      "censoring_rate": 0.666667,
+      "ceiling_hit_rate": 0.041667,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 44,
+        "no_progress": 2,
+        "step_ceiling": 2
+      },
+      "model_calls": 956,
+      "successful_api_calls": 2411,
+      "calls_per_successful_api_call": 0.396516
+    },
+    {
+      "scope": "covered",
+      "condition": "baseline",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "episodes": 81,
+      "pass_rate": 0.444444,
+      "censoring_rate": 0.555556,
+      "ceiling_hit_rate": 0.012346,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 80,
+        "step_ceiling": 1
+      },
+      "model_calls": 1384,
+      "successful_api_calls": 2613,
+      "calls_per_successful_api_call": 0.529659
+    },
+    {
+      "scope": "covered",
+      "condition": "baseline",
+      "card": "split",
+      "episodes": 6,
+      "pass_rate": 0.0,
+      "censoring_rate": 1.0,
+      "ceiling_hit_rate": 0.0,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 5,
+        "no_progress": 1
+      },
+      "model_calls": 125,
+      "successful_api_calls": 482,
+      "calls_per_successful_api_call": 0.259336
+    },
+    {
+      "scope": "covered",
+      "condition": "skills_failures",
+      "card": "all",
+      "episodes": 309,
+      "pass_rate": 0.288026,
+      "censoring_rate": 0.711974,
+      "ceiling_hit_rate": 0.05178,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 279,
+        "no_progress": 14,
+        "step_ceiling": 16
+      },
+      "model_calls": 6400,
+      "successful_api_calls": 12023,
+      "calls_per_successful_api_call": 0.532313
+    },
+    {
+      "scope": "covered",
+      "condition": "skills_failures",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "episodes": 174,
+      "pass_rate": 0.258621,
+      "censoring_rate": 0.741379,
+      "ceiling_hit_rate": 0.057471,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 158,
+        "no_progress": 6,
+        "step_ceiling": 10
+      },
+      "model_calls": 3690,
+      "successful_api_calls": 7260,
+      "calls_per_successful_api_call": 0.508264
+    },
+    {
+      "scope": "covered",
+      "condition": "skills_failures",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "episodes": 48,
+      "pass_rate": 0.208333,
+      "censoring_rate": 0.791667,
+      "ceiling_hit_rate": 0.0625,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 39,
+        "no_progress": 6,
+        "step_ceiling": 3
+      },
+      "model_calls": 1125,
+      "successful_api_calls": 2122,
+      "calls_per_successful_api_call": 0.53016
+    },
+    {
+      "scope": "covered",
+      "condition": "skills_failures",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "episodes": 81,
+      "pass_rate": 0.407407,
+      "censoring_rate": 0.592593,
+      "ceiling_hit_rate": 0.024691,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 77,
+        "no_progress": 2,
+        "step_ceiling": 2
+      },
+      "model_calls": 1415,
+      "successful_api_calls": 2459,
+      "calls_per_successful_api_call": 0.575437
+    },
+    {
+      "scope": "covered",
+      "condition": "skills_failures",
+      "card": "split",
+      "episodes": 6,
+      "pass_rate": 0.166667,
+      "censoring_rate": 0.833333,
+      "ceiling_hit_rate": 0.166667,
+      "ceiling_hits_under_ten_percent": false,
+      "endings": {
+        "agent_finished": 5,
+        "step_ceiling": 1
+      },
+      "model_calls": 170,
+      "successful_api_calls": 182,
+      "calls_per_successful_api_call": 0.934066
+    },
+    {
+      "scope": "covered",
+      "condition": "irrelevant_retrieval",
+      "card": "all",
+      "episodes": 309,
+      "pass_rate": 0.339806,
+      "censoring_rate": 0.660194,
+      "ceiling_hit_rate": 0.042071,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 285,
+        "no_progress": 11,
+        "step_ceiling": 13
+      },
+      "model_calls": 6528,
+      "successful_api_calls": 13897,
+      "calls_per_successful_api_call": 0.469742
+    },
+    {
+      "scope": "covered",
+      "condition": "irrelevant_retrieval",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "episodes": 174,
+      "pass_rate": 0.281609,
+      "censoring_rate": 0.718391,
+      "ceiling_hit_rate": 0.045977,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 160,
+        "no_progress": 6,
+        "step_ceiling": 8
+      },
+      "model_calls": 3600,
+      "successful_api_calls": 6825,
+      "calls_per_successful_api_call": 0.527473
+    },
+    {
+      "scope": "covered",
+      "condition": "irrelevant_retrieval",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "episodes": 48,
+      "pass_rate": 0.354167,
+      "censoring_rate": 0.645833,
+      "ceiling_hit_rate": 0.083333,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 41,
+        "no_progress": 3,
+        "step_ceiling": 4
+      },
+      "model_calls": 1203,
+      "successful_api_calls": 3828,
+      "calls_per_successful_api_call": 0.314263
+    },
+    {
+      "scope": "covered",
+      "condition": "irrelevant_retrieval",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "episodes": 81,
+      "pass_rate": 0.481481,
+      "censoring_rate": 0.518519,
+      "ceiling_hit_rate": 0.0,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 79,
+        "no_progress": 2
+      },
+      "model_calls": 1502,
+      "successful_api_calls": 2670,
+      "calls_per_successful_api_call": 0.562547
+    },
+    {
+      "scope": "covered",
+      "condition": "irrelevant_retrieval",
+      "card": "split",
+      "episodes": 6,
+      "pass_rate": 0.0,
+      "censoring_rate": 1.0,
+      "ceiling_hit_rate": 0.166667,
+      "ceiling_hits_under_ten_percent": false,
+      "endings": {
+        "agent_finished": 5,
+        "step_ceiling": 1
+      },
+      "model_calls": 223,
+      "successful_api_calls": 574,
+      "calls_per_successful_api_call": 0.388502
+    },
+    {
+      "scope": "not covered",
+      "condition": "baseline",
+      "card": "all",
+      "episodes": 3,
+      "pass_rate": 0.0,
+      "censoring_rate": 1.0,
+      "ceiling_hit_rate": 0.0,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 3
+      },
+      "model_calls": 37,
+      "successful_api_calls": 91,
+      "calls_per_successful_api_call": 0.406593
+    },
+    {
+      "scope": "not covered",
+      "condition": "baseline",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "episodes": 3,
+      "pass_rate": 0.0,
+      "censoring_rate": 1.0,
+      "ceiling_hit_rate": 0.0,
+      "ceiling_hits_under_ten_percent": true,
+      "endings": {
+        "agent_finished": 3
+      },
+      "model_calls": 37,
+      "successful_api_calls": 91,
+      "calls_per_successful_api_call": 0.406593
+    }
+  ],
+  "solved_by_both": [
+    {
+      "contrast": "Y-1",
+      "card": "all",
+      "tasks": 45,
+      "difference": -0.27037
+    },
+    {
+      "contrast": "Y-1",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 25,
+      "difference": -0.973333
+    },
+    {
+      "contrast": "Y-1",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 5,
+      "difference": 0.1
+    },
+    {
+      "contrast": "Y-1",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 15,
+      "difference": 0.777778
+    },
+    {
+      "contrast": "Y-6.2",
+      "card": "all",
+      "tasks": 39,
+      "difference": -1.183761
+    },
+    {
+      "contrast": "Y-6.2",
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 20,
+      "difference": -0.45
+    },
+    {
+      "contrast": "Y-6.2",
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 5,
+      "difference": -4.0
+    },
+    {
+      "contrast": "Y-6.2",
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 14,
+      "difference": -1.22619
+    }
+  ],
+  "slices": [
+    {
+      "slice": 1,
+      "card": "all",
+      "tasks": 10,
+      "difference": 7.133333
+    },
+    {
+      "slice": 1,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 10,
+      "difference": 7.133333
+    },
+    {
+      "slice": 2,
+      "card": "all",
+      "tasks": 10,
+      "difference": 8.833333
+    },
+    {
+      "slice": 2,
+      "card": "NVIDIA A100-SXM4-80GB",
+      "tasks": 6,
+      "difference": 5.5
+    },
+    {
+      "slice": 2,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 3,
+      "difference": 22.0
+    },
+    {
+      "slice": 2,
+      "card": "split",
+      "tasks": 1,
+      "difference": -10.666667
+    },
+    {
+      "slice": 3,
+      "card": "all",
+      "tasks": 9,
+      "difference": -2.185185
+    },
+    {
+      "slice": 3,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 9,
+      "difference": -2.185185
+    },
+    {
+      "slice": 4,
+      "card": "all",
+      "tasks": 10,
+      "difference": 1.4
+    },
+    {
+      "slice": 4,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 10,
+      "difference": 1.4
+    },
+    {
+      "slice": 5,
+      "card": "all",
+      "tasks": 10,
+      "difference": -0.266667
+    },
+    {
+      "slice": 5,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 5,
+      "difference": 2.4
+    },
+    {
+      "slice": 5,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 4,
+      "difference": -3.666667
+    },
+    {
+      "slice": 5,
+      "card": "split",
+      "tasks": 1,
+      "difference": 0.0
+    },
+    {
+      "slice": 6,
+      "card": "all",
+      "tasks": 10,
+      "difference": -1.2
+    },
+    {
+      "slice": 6,
+      "card": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "tasks": 10,
+      "difference": -1.2
+    },
+    {
+      "slice": 7,
+      "card": "all",
+      "tasks": 10,
+      "difference": 3.2
+    },
+    {
+      "slice": 7,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 10,
+      "difference": 3.2
+    },
+    {
+      "slice": 8,
+      "card": "all",
+      "tasks": 10,
+      "difference": -0.066667
+    },
+    {
+      "slice": 8,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 10,
+      "difference": -0.066667
+    },
+    {
+      "slice": 9,
+      "card": "all",
+      "tasks": 10,
+      "difference": 5.466667
+    },
+    {
+      "slice": 9,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 10,
+      "difference": 5.466667
+    },
+    {
+      "slice": 10,
+      "card": "all",
+      "tasks": 10,
+      "difference": -3.733333
+    },
+    {
+      "slice": 10,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 10,
+      "difference": -3.733333
+    },
+    {
+      "slice": 11,
+      "card": "all",
+      "tasks": 4,
+      "difference": -6.166667
+    },
+    {
+      "slice": 11,
+      "card": "NVIDIA A100-SXM4-40GB",
+      "tasks": 4,
+      "difference": -6.166667
+    }
+  ],
+  "excluded": {
+    "from Y-1": [
+      "8ce6779_3"
+    ],
+    "from Y-6.2": [
+      "8ce6779_3",
+      "d194965_1",
+      "d194965_3"
+    ],
+    "from the sensitivity repeat": [
+      "83a7951_3",
+      "d18139b_3"
+    ]
+  }
+}
