@@ -157,6 +157,22 @@ measurement.
 - `requirements-site.txt`
 - `scripts/build_site.py`
 
+## Added after the initial release
+
+`docs/retrospective.tr.md` and `docs/retrospective.en.md` were added directly in this
+repository on 29 December 2026, after the initial release. They are not part of the
+archive commit named above, and the build script did not write them. The same change
+edited these files here, and the archive does not have the edits:
+
+- `docs/result.tr.md` and `docs/result.en.md`, a link to the retrospective
+- `mkdocs.yml`, the two pages in the site navigation
+- `scripts/check_docs_parity.py`, 2 lines added. The check asks for every document's
+  category, and the pair is declared bilingual
+- `PROVENANCE.md`, this section
+
+This is the one addition of its kind. Its commit mirrors no archive commit and has no
+`Archive:` line.
+
 ## Derived data
 
 The files listed in `derived/MANIFEST.json` are data files that carry AppWorld route

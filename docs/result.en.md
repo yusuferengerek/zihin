@@ -1,6 +1,6 @@
 # Result
 
-*[Türkçe](result.tr.md)*
+*[Retrospective](retrospective.en.md) · [Türkçe](result.tr.md)*
 
 The experiment asks whether skill cards and failure cards compiled from past episodes lower the
 number of model calls an agent makes to solve a new task.
