@@ -167,7 +167,8 @@ edited these files here, and the archive does not have the edits:
 - `docs/result.tr.md` and `docs/result.en.md`, a link to the retrospective
 - `README.md` and `README.tr.md`, one paragraph. The analysis and the trigger are called
   pre-specified there, and the rules written after the runs are linked
-- `PROJECT_STATUS.md`, one line, with the same wording for the remaining steps
+- `PROJECT_STATUS.md`, one paragraph. It uses the same wording, and it says that this
+  repository was rebuilt and the record is published on its release
 - `mkdocs.yml`, the two pages in the site navigation
 - `scripts/check_docs_parity.py`, 2 lines added. The check asks for every document's
   category, and the pair is declared bilingual

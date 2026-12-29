@@ -136,8 +136,8 @@ Bağlam montajcısı tasarlandı. Şu an iskelenin kendi kesme mantığı işliy
 
 ## Bir sonraki adım
 
-Önceden belirlenen adımlardan koşulacak olan kalmadı: faz 1 kapandı ve faz 2 koşulmuyor (`K-243`). Kalan iki iş
-deneysel değil: açık deponun yeniden kurulması (`K-244`) ve deneyin kaydının onun sürümünde yayımlanması (`K-246`).
+Önceden belirlenen adımlardan koşulacak olan kalmadı: faz 1 kapandı ve faz 2 koşulmuyor (`K-243`). Açık depo
+yeniden kuruldu (`K-244`) ve deneyin kaydı onun sürümünde yayımlandı (`K-246`).
 Ölçümü tanımlayan yolların kabul edilen değişiklikleri
 `zihin.declared`'da blob çiftleri olarak bildirildi (`K-222`). Deneyin kaydı `colab-sonuclari` dalında taşındı
 ve her görevden sonra yayımlandı; Drive isteğe bağlıydı (`K-224`).
