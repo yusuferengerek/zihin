@@ -167,12 +167,13 @@ edited these files here, and the archive does not have the edits:
 - `docs/result.tr.md` and `docs/result.en.md`, a link to the retrospective
 - `README.md` and `README.tr.md`, one paragraph. The analysis and the trigger are called
   pre-specified there, and the rules written after the runs are linked
+- `PROJECT_STATUS.md`, one line, with the same wording for the remaining steps
 - `mkdocs.yml`, the two pages in the site navigation
 - `scripts/check_docs_parity.py`, 2 lines added. The check asks for every document's
   category, and the pair is declared bilingual
 - `PROVENANCE.md`, this section
 
-This is the one addition of its kind. Its commit mirrors no archive commit and has no
+This is the one addition of its kind. Its commits mirror no archive commit and have no
 `Archive:` line.
 
 ## Derived data

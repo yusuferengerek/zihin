@@ -7,10 +7,10 @@ yürüdüğünü, nerede hata yaptığımı ve bir daha nasıl yapacağımı anl
 
 ## Sonuç, tek paragraf
 
-Faz 1 koştu: 104 görev, 930 epizot, tek model, tek ortam. Beceri ve hata kartları model çağrısını
-düşürmedi (+1,59 çağrı, %95 aralık −1,21 ile 4,26) ve aynı sayıda alakasız kart taşıyan kontrolden
-iyi çıkmadı. Faz 2 koşulmadı. Deney çalıştı. Kartların model çağrısını düşürdüğü gösterilemedi,
-etkisiz oldukları da gösterilmedi.
+Faz 1 koştu: 104 görev, 930 epizot, tek model, tek ortam. Beceri ve hata kartlarının model
+çağrısını düşürdüğüne dair kanıt yok (+1,59 çağrı, %95 aralık −1,21 ile 4,26) ve kartlar aynı sayıda
+alakasız kart taşıyan kontrolden iyi çıkmadı. Faz 2 koşulmadı. Deney çalıştı. Kartların model
+çağrısını düşürdüğü gösterilemedi, etkisiz oldukları da gösterilmedi.
 
 ## İyi giden
 
