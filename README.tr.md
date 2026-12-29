@@ -35,10 +35,11 @@ sayılar, neyi göstermedikleri ve ön kayıttan her sapma tek sayfada:
 Faz 1 koşuldu, faz 2 koşulmuyor. Şartlar kurulum protokolünün 19.6 bölümünde ve ön kaydın
 eklerinde donduruldu. Sürücü, `scripts/run_experiment.py`, faz 1'i eylem tabakasının 104 görevinde
 dilim dilim koştu: kapsanan 103 görevde 3 koşul (`baseline`, `skills_failures`,
-`irrelevant_retrieval`) × 3 seed, `8ce6779_3`'te yalnız baseline × 3, toplam 930 epizot. Ön kayıtlı
-analiz 28 Aralık 2026'da bir kez koştu (K-242). Örneklemi büyütecek ön kayıtlı tetik ateşledi ve
-izlenmedi, ikinci faz da koşulmuyor. İki karar da sonuç okunduktan sonra verildi (ön kayıt A.7,
-K-243).
+`irrelevant_retrieval`) × 3 seed, `8ce6779_3`'te yalnız baseline × 3, toplam 930 epizot. Önceden
+belirlenen analiz 28 Aralık 2026'da bir kez koştu (K-242). Koşulardan sonra yazılan kurallar
+[sonuç sayfasında](docs/result.tr.md) listeli. Örneklemi büyütmek için önceden belirlenen tetik
+ateşledi ve izlenmedi, ikinci faz da koşulmuyor. İki karar da sonuç okunduktan sonra verildi (ön kayıt
+A.7, K-243).
 
 **Kayıtta 930 deney epizodu var.** Arşivin 3 yerel kayıt veritabanında deneyin çalışma önekiyle (`dny`) 930 epizot var: 104 görev, 930 koşu, koşullar `baseline`, `irrelevant_retrieval`, `skills_failures`. Sayım bu ağacın ölçümü alınırken yapıldı.
 

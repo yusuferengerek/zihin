@@ -9,20 +9,25 @@ yürüdüğünü, nerede hata yaptığımı ve bir daha nasıl yapacağımı anl
 
 Faz 1 koştu: 104 görev, 930 epizot, tek model, tek ortam. Beceri ve hata kartları model çağrısını
 düşürmedi (+1,59 çağrı, %95 aralık −1,21 ile 4,26) ve aynı sayıda alakasız kart taşıyan kontrolden
-iyi çıkmadı. Faz 2 koşulmadı. Deney çalıştı, cevap hayır.
+iyi çıkmadı. Faz 2 koşulmadı. Deney çalıştı. Kartların model çağrısını düşürdüğü gösterilemedi,
+etkisiz oldukları da gösterilmedi.
 
 ## İyi giden
 
 - Hacmi eşlenmiş kontrol kolu. Kartın içeriği ile bağlama eklenen metnin hacmini ayıran tek şey buydu.
 - Kayda yalnız ekleme yapıldı ve onaylayıcı analiz bir kez koştu.
-- Her değişiklik depoda bağımsız olarak doğrulandı. Ölçüm dosyalarını silen yayım hatası böyle bulundu.
+- Her pull request birleştirilmeden önce depoya karşı denetlendi. Bu denetim deponun dışında yapıldı ve
+  depoda inceleme kaydı bırakmadı. Ölçüm dosyalarını düşüren yayım hatası da böyle bir denetimde, kayıt
+  pull request'e girmeden önce bulundu.
 
 ## Kötü giden
 
-1. Mekanizmaya üç buçuk ay boyunca hiç bakmadım. Kalkan, derleyici, indeks, getirici, kayıt ve ön
-   kayıt kuruldu. Bu sürede deneyin modeliyle kartlı tek bir epizot koşmadı. Kartların bir şey yapıp
-   yapmadığını ilk kez analiz gününde gördüm. Ayrı görevlerde on görevlik bir deneme aynı işareti
-   aylar önce verirdi.
+1. Üç buçuk ay içinde mekanizmaya yalnız 17 ve 18 Ağustos'ta, 7B modelle baktım. İlki on epizotluk bir
+   demoydu. İkincisi üç kollu, 45 epizotluk bir koşuydu ve [raporu](reports/uc-kollu-kart-kosusu.md),
+   gürültü kolların arasındaki farktan büyük olduğu için kolların birbirinden ayrılmadığını gösteriyor.
+   Kalkan, derleyici, indeks, getirici, kayıt ve ön kayıt kuruldu. Deney 23 Kasım'da başlayana kadar
+   deneyin modeliyle kartlı tek bir epizot koşmadı. Ondan sonra da deneyin koşullara göre sonucu
+   analize kadar okunmadı.
 
 2. Ölçüyü, tabanda iyileşecek yer olmayan bir noktada seçtim. Taban görevlerin üçte ikisini
    çözemiyordu. Çözülmeyen epizot tavan değeriyle sayıldığı için ölçü fiilen verimliliği ölçmedi,
@@ -42,11 +47,13 @@ iyi çıkmadı. Faz 2 koşulmadı. Deney çalıştı, cevap hayır.
 
 6. Sürecin koruduğu şeyi son gün bıraktım. Ön kaydın yazımını sonuçtan sonra düzelttim ve ön kaydın
    ilk yayımlandığı açık depoyu silip yenisini kurdum. İçerik değişmedi ve özgün metin özel arşivde
-   duruyor. Ama ön kaydın veriden önce yazıldığını dışarıdan gösteren kayıt artık yok. Bu yüzden
-   çalışmayı ön kayıtlı diye sunmuyorum. Doğru ifade şu: birincil ölçü ve analiz önceden belirlendi,
-   sapmaların hepsi sonuç sayfasında listelendi.
+   duruyor. Ama ön kaydın veriden önce yazıldığını dışarıdan gösteren kayıt artık açık değil. Silinen
+   depo 28 Mart 2027'ye kadar geri yüklenebilir, bu tarihten sonra geri gelmez. Bu yüzden çalışmayı ön
+   kayıtlı diye sunmuyorum. Doğru ifade şu: birincil ölçü ve analiz önceden belirlendi, sapmaların
+   hepsi sonuç sayfasında listelendi.
 
-7. Koşuları gereğinden yavaş yürüttüm. Hat oturduktan sonra da her on görevde durup kaydı içe aldım.
+7. Koşuları gereğinden yavaş yürüttüm. Hat oturduktan sonra da on görevlik dilimlerin çoğunu tek tek
+   içe aldım. Dilim 5 ile 6 ve dilim 10 ile 11 birlikte alındı.
 
 ## Bir dahaki sefere
 

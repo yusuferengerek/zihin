@@ -165,6 +165,8 @@ archive commit named above, and the build script did not write them. The same ch
 edited these files here, and the archive does not have the edits:
 
 - `docs/result.tr.md` and `docs/result.en.md`, a link to the retrospective
+- `README.md` and `README.tr.md`, one paragraph. The analysis and the trigger are called
+  pre-specified there, and the rules written after the runs are linked
 - `mkdocs.yml`, the two pages in the site navigation
 - `scripts/check_docs_parity.py`, 2 lines added. The check asks for every document's
   category, and the pair is declared bilingual
