@@ -75,6 +75,8 @@ BILINGUAL = {
     "docs/14-alternatives-ledger",
     # the experiment's result, one page; it is the first thing both READMEs link to
     "docs/result",
+    # the retrospective; the result page links to it
+    "docs/retrospective",
 }
 
 # A translation is owed and the wave is named. Separate from TURKISH_ONLY so

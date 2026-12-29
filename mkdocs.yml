@@ -13,6 +13,7 @@ theme:
 nav:
   - Overview: README.md
   - Result: docs/result.en.md
+  - Retrospective: docs/retrospective.en.md
   - Question and design:
       - Problem definition: docs/01-problem-definition.en.md
       - Research question: docs/02-research-question.en.md
@@ -39,6 +40,7 @@ nav:
       - docs/10-external-review.tr.md
       - docs/11-falsification.tr.md
       - docs/appworld-facts.tr.md
+      - docs/retrospective.tr.md
       - docs/reports/asama-0.md
       - docs/reports/asama-1.md
       - docs/reports/asama-2.md

@@ -1,6 +1,6 @@
 # Sonuç
 
-*[English](result.en.md)*
+*[Geriye bakış](retrospective.tr.md) · [English](result.en.md)*
 
 Deney şu soruyu soruyor: geçmiş epizotlardan derlenmiş beceri kartları ve hata kartları, bir ajanın
 yeni bir görevi çözmek için yaptığı model çağrısı sayısını düşürüyor mu?
