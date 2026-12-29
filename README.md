@@ -38,8 +38,9 @@ Phase 1 ran, and phase 2 will not. The conditions were frozen in section 19.6 of
 protocol and in the preregistration's addenda. The driver, `scripts/run_experiment.py`, ran phase
 1 slice by slice on the action stratum's 104 tasks: three conditions (`baseline`,
 `skills_failures` and `irrelevant_retrieval`) times three seeds on the 103 covered tasks, and the
-baseline alone three times on `8ce6779_3`, 930 episodes in all. The preregistered analysis ran
-once, on 28 December 2026 (K-242). The preregistered trigger for enlarging the sample fired and
+baseline alone three times on `8ce6779_3`, 930 episodes in all. The pre-specified analysis ran
+once, on 28 December 2026 (K-242). The rules written after the runs are listed on the
+[results page](docs/result.en.md). The pre-specified trigger for enlarging the sample fired and
 was not followed, and the second phase is not run. Both were decided after the result was read
 (preregistration A.7, K-243).
 

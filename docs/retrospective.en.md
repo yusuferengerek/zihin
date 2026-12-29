@@ -10,23 +10,27 @@ the work went, where I made mistakes and how I will do it next time.
 Phase 1 ran: 104 tasks, 930 episodes, one model, one environment. The skill and failure cards did not
 lower the number of model calls (+1.59 calls, 95% interval −1.21 to 4.26), and they did no better than
 the control that carried the same number of unrelated cards. Phase 2 was not run. The experiment
-worked, and the answer is no.
+worked. It did not show that the cards lower the number of model calls, and it did not show that they
+have no effect either.
 
 ## What went well
 
 - The control arm with matched volume. It was the only thing that separated a card's content from the
   volume of text added to the context.
 - The record was only ever added to, and the confirmatory analysis ran once.
-- Every change was verified independently in the repository. The publishing bug that deleted
-  measurement files was found this way.
+- Every pull request was checked against the repository before it was merged. That check happened
+  outside the repository and left no review record in it. The publishing defect that dropped
+  measurement files was also found in such a check, before the record reached a pull request.
 
 ## What went badly
 
-1. For three and a half months I did not look at the mechanism at all. The shield, the compiler, the
-   index, the retriever, the record and the preregistration were built. In that time not a single
-   episode with cards ran on the experiment's model. I first saw whether the cards did anything on the
-   day of the analysis. A ten-task trial on separate tasks would have given the same signal months
-   earlier.
+1. In three and a half months I looked at the mechanism only on 17 and 18 August, with the 7B model. The
+   first look was a demo of ten episodes. The second was a run of 45 episodes in three arms, and its
+   [report](reports/uc-kollu-kart-kosusu.md), in Turkish, shows that the arms did not separate, because
+   the noise was larger than the difference between them. The shield, the compiler, the index, the
+   retriever, the record and the preregistration were built. Not a single episode with cards ran on the
+   experiment's model before the experiment began on 23 November. After that, the experiment's outcome by
+   condition was not read until the analysis.
 
 2. I chose the measure at a point where the baseline left no room for improvement. The baseline could
    not solve two thirds of the tasks. Because an unsolved episode counts as its ceiling, the measure in
@@ -51,13 +55,15 @@ worked, and the answer is no.
 6. On the last day I let go of the thing the process protected. I edited the preregistration's wording
    after the result, and I deleted the public repository where the preregistration was first published
    and set up a new one. The content did not change, and the original text is in the private archive.
-   But the record that showed from the outside that the preregistration was written before the data no
-   longer exists. For this reason I do not present the work as preregistered. The correct statement is
-   this: the primary measure and the analysis were set in advance, and all of the deviations are listed
-   on the results page.
+   But the record that showed from the outside that the preregistration was written before the data is
+   no longer public. The deleted repository can be restored until 28 March 2027, and after that it is
+   gone. For this reason I do not present the work as preregistered. The correct statement is this: the
+   primary measure and the analysis were set in advance, and all of the deviations are listed on the
+   results page.
 
-7. I carried out the runs more slowly than necessary. Even after the pipeline had settled, I stopped
-   every ten tasks and took the record in.
+7. I carried out the runs more slowly than necessary. Even after the pipeline had settled, I took in
+   most of the ten-task slices one at a time. Slices 5 and 6 were taken in together, and so were slices
+   10 and 11.
 
 ## Next time
 
