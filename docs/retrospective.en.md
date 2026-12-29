@@ -7,11 +7,11 @@ the work went, where I made mistakes and how I will do it next time.
 
 ## The result, in one paragraph
 
-Phase 1 ran: 104 tasks, 930 episodes, one model, one environment. The skill and failure cards did not
-lower the number of model calls (+1.59 calls, 95% interval −1.21 to 4.26), and they did no better than
-the control that carried the same number of unrelated cards. Phase 2 was not run. The experiment
-worked. It did not show that the cards lower the number of model calls, and it did not show that they
-have no effect either.
+Phase 1 ran: 104 tasks, 930 episodes, one model, one environment. There is no evidence that the skill
+and failure cards lower the number of model calls (+1.59 calls, 95% interval −1.21 to 4.26), and the
+cards did no better than the control that carried the same number of unrelated cards. Phase 2 was not
+run. The experiment worked. It did not show that the cards lower the number of model calls, and it did
+not show that they have no effect either.
 
 ## What went well
 
